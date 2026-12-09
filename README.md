@@ -1,5 +1,5 @@
 # ACC Reality Check
-#### Group Members: Emma Kee (hvh6ng), Kylie Sharp (dhq4mr), and Raffaella Alpaca (bet3at)
+#### Group Members: Emma Kee (hvh6ng), Kylie Sharp (dhq4mr), Raffaella Alpaca (bet3at), and Sophie Li (aqy7vc)
 
 ### Project Question
 Which ACC men's basketball teams are performing as well as their records suggest, and which teams have built their records by playing weaker opponents?
