@@ -53,8 +53,21 @@ The database stores ratings for every Division I team, not just ACC teams, becau
 ### How to Run the Project
 
 ### Live API Address With Its Routes
+**Live address:** https://sophieli0113.pythonanywhere.com
 
----
+**Interactive documentation:** https://sophieli0113.pythonanywhere.com/docs
+
+The API is a FastAPI app (`api/main.py`) that reads only `acc.db`.
+
+| Route | What it returns | Errors |
+|---|---|---|
+| `/teams` | All 18 ACC teams with record, efficiency margin, average opponent Barthag, and our label | — |
+| `/teams/{team}` | One team's summary and its last five games | Unknown team → 404 |
+| `/games?date=YYYY-MM-DD` | Every game on that Eastern date, with both teams and scores | Bad date format → 400 |
+| `/matchup?a=...&b=...` | Both teams' current ratings, the favorite, and the efficiency margin gap | Unknown team → 404 |
+| `/leaders?stat=...` | ACC players ranked by points, rebounds, assists, steals, or blocks per game | Any other stat → 400 |
+
+Example: https://sophieli0113.pythonanywhere.com/teams/Virginia
 
 ### Presentation Video Link: 
 
