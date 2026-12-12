@@ -69,7 +69,7 @@ The API is a FastAPI app (`api/main.py`) that reads only `acc.db`.
 
 Example: https://sophieli0113.pythonanywhere.com/teams/Virginia
 
-### Presentation Link: https://docs.google.com/presentation/d/1NHvzBKc2FOwkQU0Po9D2lFaRUpnnWgKFu3Ob8-JMous/edit?usp=sharing
+# Presentation Link: https://docs.google.com/presentation/d/1NHvzBKc2FOwkQU0Po9D2lFaRUpnnWgKFu3Ob8-JMous/edit?usp=sharing
 ### Presentation Video Link: 
 
 ---
