@@ -77,6 +77,7 @@ Example: https://sophieli0113.pythonanywhere.com/teams/Virginia
 ### Reflection
 **The Crosswalk** \
 _Which names failed to match, how did you fix them, and what would have happened to your answers if one ACC school had gone unmatched?_
+**Answer:** During the crosswalk part of the project, we noticed that ESPN and Torvik had different naming conventions for the teams, so we attempted to standardize these team names to ensure they matched. To standardize them, we converted them all to lowercase, removed the punctuation, and also treated the abbreviations as equal, which matched 144/155 of the ESPN teams. In addition to the 144/155 matched teams, we manually corrected the remaining unmatched names, such as Miami to Miami FL and Ole Miss to Mississippi. Adams State was not available in Torvik, so we made the decision to keep the game results but did not impute the missing rating. If one of the ACC schools were unmatched, our analysis would be incomplete. This could result in excluding the school from comparisons or analyses that utilized ESPN or Torvik data, which thus would make the analysis incomplete.  To ensure that we did not have any unmatched schools, we validated the 19 ACC schools before moving forward with the analysis. 
 
 **A Pipeline Decision** \
 _Choose one decision, such as how you handled unrated opponents, how you estimated possessions, or how you assigned game dates. What else could you have done, and how might your results have changed?_
