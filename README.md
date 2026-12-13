@@ -83,6 +83,7 @@ _Choose one decision, such as how you handled unrated opponents, how you estimat
 
 **Trust** \
 _If your pipeline ran automatically every morning for the rest of the season, what would break first, and how would you find out?_
+**Answer:** We think the Torvik part would break first. Torvik doesn't let Colab download the file, so someone has to download it by hand every day and save it as torvik_YYYY-MM-DD.csv. Our notebook gets the snapshot date from the file name, so if someone forgets a day or names the file a little differently, the notebook still runs but uses the wrong date, and we wouldn't get an error. ESPN is less of a worry because our code already stops if the data comes back in a different format. To catch the Torvik problem, we could add a check that the file names are in the right format and that the newest file is only a day or two old. We could also make the API show which snapshot date it's using, so it's easy to see if it falls behind.
 
 **Our Numbers and Torvik's** \
 _Describe a place where your own calculation and Torvik's rating told different stories. Which did you believe, and why?_
