@@ -49,8 +49,20 @@ The database stores ratings for every Division I team, not just ACC teams, becau
 | ```player_games``` | Player per game | Stores individual player statistics, including minutes, points, rebounds, assists, steals, blocks, and turnovers. |
 
 ### Dates We Pulled the Source URLs
+- Torvik Dates:
+  - November 23, 2026
+  - November 30, 2026
+  - December 2, 2026
+  - December 5, 2026
+  - December 7, 2026
+  - December 9, 2026
+- ESPN Dates: November 1–December 16, 2026
 
 ### How to Run the Project
+1. Clone the GitHub repository to your computer.
+2. Open the project notebook in Google Colab or Jupyter Notebook.
+3. Make sure the data/raw/ folders and required CSV and JSON files are available.
+4. Run the notebook cells in order to collect, clean, and transform the data.
 
 ### Live API Address With Its Routes
 **Live address:** https://sophieli0113.pythonanywhere.com
