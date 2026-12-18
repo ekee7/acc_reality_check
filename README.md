@@ -65,9 +65,9 @@ The database stores ratings for every Division I team, not just ACC teams, becau
 4. Run the notebook cells in order to collect, clean, and transform the data.
 
 ### Live API Address With Its Routes
-**Live address:** https://sophieli0113.pythonanywhere.com
+**Live Address:** https://sophieli0113.pythonanywhere.com
 
-**Interactive documentation:** https://sophieli0113.pythonanywhere.com/docs
+**Interactive Documentation:** https://sophieli0113.pythonanywhere.com/docs
 
 The API is a FastAPI app (`api/main.py`) that reads only `acc.db`.
 
@@ -79,10 +79,10 @@ The API is a FastAPI app (`api/main.py`) that reads only `acc.db`.
 | `/matchup?a=...&b=...` | Both teams' current ratings, the favorite, and the efficiency margin gap | Unknown team → 404 |
 | `/leaders?stat=...` | ACC players ranked by points, rebounds, assists, steals, or blocks per game | Any other stat → 400 |
 
-Example: https://sophieli0113.pythonanywhere.com/teams/Virginia
+**Example:** https://sophieli0113.pythonanywhere.com/teams/Virginia
 
-##### Presentation Link: https://docs.google.com/presentation/d/1NHvzBKc2FOwkQU0Po9D2lFaRUpnnWgKFu3Ob8-JMous/edit?usp=sharing
-### Presentation Video Link: https://drive.google.com/file/d/1NaOgBuLCoFlbB1DminIsbZowKihRzamP/view?usp=sharing
+**Presentation Link:** https://docs.google.com/presentation/d/1NHvzBKc2FOwkQU0Po9D2lFaRUpnnWgKFu3Ob8-JMous/edit?usp=sharing
+**Presentation Video Link:** https://drive.google.com/file/d/1NaOgBuLCoFlbB1DminIsbZowKihRzamP/view?usp=sharing
 
 ---
 
